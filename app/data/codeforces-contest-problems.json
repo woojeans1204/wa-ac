@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T07:47:52.790Z",
+  "updatedAt": "2026-11-28T18:26:24.170Z",
   "problemsetFetchedAt": "2026-11-28T07:47:52.738Z",
   "ratingDisagreements": [
     {
@@ -202252,6 +202252,42 @@
     "106859": {
       "id": 106859,
       "name": "OCPC 2023 Winter, Day 4: Jatin Garg Contest 1",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
+    },
+    "106860": {
+      "id": 106860,
+      "name": "OCPC 2025 Winter, Day 2: Songyang Chen Contest 5",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
+    },
+    "106861": {
+      "id": 106861,
+      "name": "2026年“登峰杯”大学生程序设计联赛",
+      "startTimeSeconds": 1795842000,
+      "durationSeconds": 18000
+    },
+    "106862": {
+      "id": 106862,
+      "name": "OCPC 2026 Winter, Day 1: KIT-∞ Contest",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
+    },
+    "106863": {
+      "id": 106863,
+      "name": "OCPC 2024 Winter, Day 5: Batrr Contest",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
+    },
+    "106864": {
+      "id": 106864,
+      "name": "OCPC 2023 Fall, Day 8: Songyang Chen Contest 4",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
+    },
+    "106865": {
+      "id": 106865,
+      "name": "OCPC 2025 Summer, Day 9: Indian Contest",
       "startTimeSeconds": null,
       "durationSeconds": 18000
     }
