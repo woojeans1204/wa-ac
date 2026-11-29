@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T18:26:24.170Z",
-  "problemsetFetchedAt": "2026-11-28T07:47:52.738Z",
+  "updatedAt": "2026-11-29T07:26:30.054Z",
+  "problemsetFetchedAt": "2026-11-29T07:26:29.998Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -172902,6 +172902,7 @@
           "tags": [
             "binary search",
             "bitmasks",
+            "greedy",
             "math"
           ]
         },
