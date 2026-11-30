@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T07:26:30.054Z",
+  "updatedAt": "2026-11-30T16:07:38.513Z",
   "problemsetFetchedAt": "2026-11-29T07:26:29.998Z",
   "ratingDisagreements": [
     {
@@ -202289,6 +202289,12 @@
     "106865": {
       "id": 106865,
       "name": "OCPC 2025 Summer, Day 9: Indian Contest",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
+    },
+    "106869": {
+      "id": 106869,
+      "name": "Интернет-олимпиады, Сезон 2026-2027, Четвертая командная олимпиада",
       "startTimeSeconds": null,
       "durationSeconds": 18000
     }
