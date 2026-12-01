@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-30T16:07:38.513Z",
+  "updatedAt": "2026-12-01T07:14:38.384Z",
   "problemsetFetchedAt": "2026-11-29T07:26:29.998Z",
   "ratingDisagreements": [
     {
@@ -185988,6 +185988,12 @@
       "id": 2293,
       "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
       "startTimeSeconds": 1797258900,
+      "durationSeconds": 7200
+    },
+    "2294": {
+      "id": 2294,
+      "name": "Codeforces Round 1139 (Div. 2)",
+      "startTimeSeconds": 1796481300,
       "durationSeconds": 7200
     },
     "100001": {
