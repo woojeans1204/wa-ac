@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T20:29:17.278Z",
+  "updatedAt": "2026-12-05T21:28:34.222Z",
   "problemsetFetchedAt": "2026-12-05T20:29:17.226Z",
   "ratingDisagreements": [
     {
@@ -172958,6 +172958,85 @@
           ]
         }
       ]
+    },
+    "2294": {
+      "name": "Codeforces Round 1139 (Div. 2)",
+      "fetchedAt": "2026-12-05T21:28:34.159Z",
+      "problems": [
+        {
+          "contestId": 2294,
+          "index": "A",
+          "name": "Domino String",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "greedy"
+          ]
+        },
+        {
+          "contestId": 2294,
+          "index": "B",
+          "name": "Koshary II",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "constructive algorithms",
+            "math"
+          ]
+        },
+        {
+          "contestId": 2294,
+          "index": "C",
+          "name": "Double Split Experiment",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "brute force",
+            "data structures",
+            "math"
+          ]
+        },
+        {
+          "contestId": 2294,
+          "index": "D",
+          "name": "Drama",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "bitmasks",
+            "brute force",
+            "dp"
+          ]
+        },
+        {
+          "contestId": 2294,
+          "index": "E",
+          "name": "Magnetic",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "dfs and similar",
+            "dp",
+            "graphs",
+            "greedy",
+            "shortest paths",
+            "trees"
+          ]
+        },
+        {
+          "contestId": 2294,
+          "index": "F",
+          "name": "Homecoming",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "dfs and similar",
+            "dp",
+            "implementation",
+            "trees"
+          ]
+        }
+      ]
     }
   },
   "contestMetadata": {
@@ -186010,6 +186089,12 @@
       "name": "Codeforces Round 1139 (Div. 2)",
       "startTimeSeconds": 1796481300,
       "durationSeconds": 7200
+    },
+    "2295": {
+      "id": 2295,
+      "name": "Codeforces Round (Div. 3)",
+      "startTimeSeconds": 1796999700,
+      "durationSeconds": 8100
     },
     "100001": {
       "id": 100001,
@@ -202322,6 +202407,12 @@
     "106870": {
       "id": 106870,
       "name": "2026 四川地区联合新生赛",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
+    },
+    "106874": {
+      "id": 106874,
+      "name": "Inter University Programming Contest - MU CSE Fest 2026",
       "startTimeSeconds": null,
       "durationSeconds": 18000
     }
