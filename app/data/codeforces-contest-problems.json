@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T04:57:05.353Z",
-  "problemsetFetchedAt": "2026-12-02T02:27:32.100Z",
+  "updatedAt": "2026-12-05T20:29:17.278Z",
+  "problemsetFetchedAt": "2026-12-05T20:29:17.226Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -171444,7 +171444,7 @@
           "contestId": 2272,
           "index": "A",
           "name": "Maximize One MEX",
-          "rating": null,
+          "rating": 800,
           "standingsRating": null,
           "tags": [
             "brute force",
@@ -171456,7 +171456,7 @@
           "contestId": 2272,
           "index": "B",
           "name": "Frogs Jump",
-          "rating": null,
+          "rating": 1000,
           "standingsRating": null,
           "tags": [
             "constructive algorithms",
@@ -171467,7 +171467,7 @@
           "contestId": 2272,
           "index": "C",
           "name": "Yet Another Black Cell Problem",
-          "rating": null,
+          "rating": 1300,
           "standingsRating": null,
           "tags": [
             "binary search",
@@ -171480,7 +171480,7 @@
           "contestId": 2272,
           "index": "D",
           "name": "Connecting the Conflicts",
-          "rating": null,
+          "rating": 1700,
           "standingsRating": null,
           "tags": [
             "brute force",
@@ -171493,7 +171493,7 @@
           "contestId": 2272,
           "index": "E",
           "name": "Memory Cell Interception",
-          "rating": null,
+          "rating": 2100,
           "standingsRating": null,
           "tags": [
             "binary search",
@@ -171505,7 +171505,7 @@
           "contestId": 2272,
           "index": "F",
           "name": "Tree Reduction Game",
-          "rating": null,
+          "rating": 2300,
           "standingsRating": null,
           "tags": [
             "dfs and similar",
@@ -171518,7 +171518,7 @@
           "contestId": 2272,
           "index": "G",
           "name": "Ranges",
-          "rating": null,
+          "rating": 2400,
           "standingsRating": null,
           "tags": [
             "data structures",
@@ -171883,7 +171883,7 @@
           "contestId": 2277,
           "index": "A",
           "name": "Subset Selecting",
-          "rating": null,
+          "rating": 800,
           "standingsRating": null,
           "tags": [
             "greedy"
@@ -171893,7 +171893,7 @@
           "contestId": 2277,
           "index": "B",
           "name": "Sequence Decreasing",
-          "rating": null,
+          "rating": 900,
           "standingsRating": null,
           "tags": [
             "constructive algorithms",
@@ -171904,7 +171904,7 @@
           "contestId": 2277,
           "index": "C",
           "name": "Edge Addeleting",
-          "rating": null,
+          "rating": 1300,
           "standingsRating": null,
           "tags": [
             "dfs and similar",
@@ -171916,7 +171916,7 @@
           "contestId": 2277,
           "index": "D1",
           "name": "Number Operating (Easy Version)",
-          "rating": null,
+          "rating": 1700,
           "standingsRating": null,
           "tags": [
             "binary search",
@@ -171929,7 +171929,7 @@
           "contestId": 2277,
           "index": "D2",
           "name": "Number Operating (Hard Version)",
-          "rating": null,
+          "rating": 2300,
           "standingsRating": null,
           "tags": [
             "bitmasks",
@@ -171942,7 +171942,7 @@
           "contestId": 2277,
           "index": "E",
           "name": "Tree Guessing",
-          "rating": null,
+          "rating": 2400,
           "standingsRating": null,
           "tags": [
             "constructive algorithms",
@@ -171954,7 +171954,7 @@
           "contestId": 2277,
           "index": "F",
           "name": "Token Re-Moving",
-          "rating": null,
+          "rating": 2400,
           "standingsRating": null,
           "tags": [
             "data structures",
@@ -171973,7 +171973,7 @@
           "contestId": 2278,
           "index": "A",
           "name": "Fraction and Six",
-          "rating": null,
+          "rating": 800,
           "standingsRating": null,
           "tags": [
             "implementation",
@@ -171985,7 +171985,7 @@
           "contestId": 2278,
           "index": "B",
           "name": "Stakes and Shapes",
-          "rating": null,
+          "rating": 800,
           "standingsRating": null,
           "tags": [
             "constructive algorithms",
@@ -171996,7 +171996,7 @@
           "contestId": 2278,
           "index": "C",
           "name": "Math and Physics",
-          "rating": null,
+          "rating": 1000,
           "standingsRating": null,
           "tags": [
             "greedy"
@@ -172006,7 +172006,7 @@
           "contestId": 2278,
           "index": "D",
           "name": "Lock and Unlock",
-          "rating": null,
+          "rating": 1200,
           "standingsRating": null,
           "tags": [
             "greedy"
@@ -172016,7 +172016,7 @@
           "contestId": 2278,
           "index": "E",
           "name": "Swap and Negate",
-          "rating": null,
+          "rating": 1400,
           "standingsRating": null,
           "tags": [
             "constructive algorithms",
@@ -172027,7 +172027,7 @@
           "contestId": 2278,
           "index": "F",
           "name": "Modulo and Counting",
-          "rating": null,
+          "rating": 1900,
           "standingsRating": null,
           "tags": [
             "dp",
@@ -172039,7 +172039,7 @@
           "contestId": 2278,
           "index": "G",
           "name": "0s and 1s",
-          "rating": null,
+          "rating": 2200,
           "standingsRating": null,
           "tags": [
             "bitmasks",
@@ -172060,7 +172060,7 @@
           "contestId": 2279,
           "index": "A",
           "name": "Reverse and Double",
-          "rating": null,
+          "rating": 1400,
           "standingsRating": null,
           "tags": [
             "binary search",
@@ -172073,7 +172073,7 @@
           "contestId": 2279,
           "index": "B",
           "name": "Balanced Subsets",
-          "rating": null,
+          "rating": 1700,
           "standingsRating": null,
           "tags": [
             "bitmasks",
@@ -172085,7 +172085,7 @@
           "contestId": 2279,
           "index": "C",
           "name": "Anti-Productive",
-          "rating": null,
+          "rating": 1800,
           "standingsRating": null,
           "tags": [
             "brute force",
@@ -172098,7 +172098,7 @@
           "contestId": 2279,
           "index": "D",
           "name": "Meta Graph",
-          "rating": null,
+          "rating": 2300,
           "standingsRating": null,
           "tags": [
             "constructive algorithms",
@@ -172111,7 +172111,7 @@
           "contestId": 2279,
           "index": "E",
           "name": "Save Me!",
-          "rating": null,
+          "rating": 2800,
           "standingsRating": null,
           "tags": [
             "brute force",
@@ -172124,7 +172124,7 @@
           "contestId": 2279,
           "index": "F",
           "name": "The Stones of Nim",
-          "rating": null,
+          "rating": 3400,
           "standingsRating": null,
           "tags": [
             "bitmasks",
@@ -172142,7 +172142,7 @@
           "contestId": 2280,
           "index": "A",
           "name": "Are They the Same?",
-          "rating": null,
+          "rating": 1000,
           "standingsRating": null,
           "tags": [
             "brute force",
@@ -172153,7 +172153,7 @@
           "contestId": 2280,
           "index": "B",
           "name": "Secret String Patterns",
-          "rating": null,
+          "rating": 1000,
           "standingsRating": null,
           "tags": [
             "interactive"
@@ -172163,17 +172163,24 @@
           "contestId": 2280,
           "index": "C",
           "name": "Reverse and Double",
-          "rating": null,
+          "rating": 1400,
           "standingsRating": null,
-          "tags": []
+          "tags": [
+            "binary search",
+            "brute force",
+            "data structures",
+            "implementation"
+          ]
         },
         {
           "contestId": 2280,
           "index": "D",
           "name": "Balanced Subsets",
-          "rating": null,
+          "rating": 1700,
           "standingsRating": null,
           "tags": [
+            "bitmasks",
+            "combinatorics",
             "dp"
           ]
         },
@@ -172181,20 +172188,27 @@
           "contestId": 2280,
           "index": "E",
           "name": "Anti-Productive",
-          "rating": null,
+          "rating": 1800,
           "standingsRating": null,
           "tags": [
+            "brute force",
             "greedy",
-            "two pointers"
+            "math",
+            "sortings"
           ]
         },
         {
           "contestId": 2280,
           "index": "F",
           "name": "Meta Graph",
-          "rating": null,
+          "rating": 2300,
           "standingsRating": null,
-          "tags": []
+          "tags": [
+            "constructive algorithms",
+            "dp",
+            "graphs",
+            "shortest paths"
+          ]
         }
       ]
     },
@@ -172206,7 +172220,7 @@
           "contestId": 2283,
           "index": "A",
           "name": "Numbers on the Board",
-          "rating": null,
+          "rating": 800,
           "standingsRating": null,
           "tags": [
             "greedy",
@@ -172218,7 +172232,7 @@
           "contestId": 2283,
           "index": "B",
           "name": "Rhythmic String",
-          "rating": null,
+          "rating": 800,
           "standingsRating": null,
           "tags": [
             "brute force",
@@ -172229,7 +172243,7 @@
           "contestId": 2283,
           "index": "C",
           "name": "Big XOR",
-          "rating": null,
+          "rating": 1300,
           "standingsRating": null,
           "tags": [
             "bitmasks",
@@ -172240,7 +172254,7 @@
           "contestId": 2283,
           "index": "D",
           "name": "Black, Gray and White",
-          "rating": null,
+          "rating": 1500,
           "standingsRating": null,
           "tags": [
             "brute force",
@@ -172253,7 +172267,7 @@
           "contestId": 2283,
           "index": "E",
           "name": "Partition of a Binary String",
-          "rating": null,
+          "rating": 1900,
           "standingsRating": null,
           "tags": [
             "combinatorics",
@@ -172264,7 +172278,7 @@
           "contestId": 2283,
           "index": "F",
           "name": "Minimize the Graph",
-          "rating": null,
+          "rating": 2300,
           "standingsRating": null,
           "tags": [
             "brute force",
@@ -172277,7 +172291,7 @@
           "contestId": 2283,
           "index": "G",
           "name": "Order Statistics on the Graph",
-          "rating": null,
+          "rating": 2700,
           "standingsRating": null,
           "tags": [
             "bitmasks",
@@ -172295,7 +172309,7 @@
           "contestId": 2284,
           "index": "A1",
           "name": "15K4JR3B (Easy Version)",
-          "rating": null,
+          "rating": 800,
           "standingsRating": null,
           "tags": [
             "greedy",
@@ -172307,7 +172321,7 @@
           "contestId": 2284,
           "index": "A2",
           "name": "15K4JR3B (Hard Version)",
-          "rating": null,
+          "rating": 800,
           "standingsRating": null,
           "tags": [
             "greedy",
@@ -172319,7 +172333,7 @@
           "contestId": 2284,
           "index": "B",
           "name": "Introduction to the Niche Internet",
-          "rating": null,
+          "rating": 1100,
           "standingsRating": null,
           "tags": [
             "constructive algorithms",
@@ -172331,7 +172345,7 @@
           "contestId": 2284,
           "index": "C1",
           "name": "Disgusting + GCD (Constructive Version)",
-          "rating": null,
+          "rating": 1300,
           "standingsRating": null,
           "tags": [
             "constructive algorithms",
@@ -172346,7 +172360,7 @@
           "contestId": 2284,
           "index": "C2",
           "name": "Disgusting + GCD (Checker Version)",
-          "rating": null,
+          "rating": 1700,
           "standingsRating": null,
           "tags": [
             "brute force",
@@ -172361,7 +172375,7 @@
           "contestId": 2284,
           "index": "D",
           "name": "The Theorem of Two Cans",
-          "rating": null,
+          "rating": 2000,
           "standingsRating": null,
           "tags": [
             "communication",
@@ -172377,7 +172391,7 @@
           "contestId": 2284,
           "index": "E",
           "name": "My Mind Is Going",
-          "rating": null,
+          "rating": 2700,
           "standingsRating": null,
           "tags": [
             "binary search",
@@ -172390,7 +172404,7 @@
           "contestId": 2284,
           "index": "F",
           "name": "Fun Times",
-          "rating": null,
+          "rating": 2700,
           "standingsRating": null,
           "tags": [
             "combinatorics",
@@ -172410,7 +172424,7 @@
           "contestId": 2285,
           "index": "A",
           "name": "Composite Permutation",
-          "rating": null,
+          "rating": 800,
           "standingsRating": null,
           "tags": [
             "constructive algorithms",
@@ -172421,7 +172435,7 @@
           "contestId": 2285,
           "index": "B",
           "name": "Diverse String",
-          "rating": null,
+          "rating": 1100,
           "standingsRating": null,
           "tags": [
             "combinatorics",
@@ -172433,7 +172447,7 @@
           "contestId": 2285,
           "index": "C",
           "name": "Max Substitution",
-          "rating": null,
+          "rating": 1400,
           "standingsRating": null,
           "tags": [
             "combinatorics",
@@ -172447,7 +172461,7 @@
           "contestId": 2285,
           "index": "D",
           "name": "Reverse Partition",
-          "rating": null,
+          "rating": 1800,
           "standingsRating": null,
           "tags": [
             "binary search",
@@ -172460,7 +172474,7 @@
           "contestId": 2285,
           "index": "E",
           "name": "Arithmetic Subarray",
-          "rating": null,
+          "rating": 2500,
           "standingsRating": null,
           "tags": [
             "data structures",
@@ -172474,7 +172488,7 @@
           "contestId": 2285,
           "index": "F",
           "name": "Mooclear Reactor 3",
-          "rating": null,
+          "rating": 2600,
           "standingsRating": null,
           "tags": [
             "data structures",
