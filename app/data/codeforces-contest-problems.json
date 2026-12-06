@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T02:42:43.542Z",
-  "problemsetFetchedAt": "2026-12-05T20:29:17.226Z",
+  "updatedAt": "2026-12-06T07:31:27.064Z",
+  "problemsetFetchedAt": "2026-12-06T07:31:27.010Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -173005,6 +173005,7 @@
           "tags": [
             "bitmasks",
             "brute force",
+            "dfs and similar",
             "dp"
           ]
         },
@@ -173015,6 +173016,7 @@
           "rating": null,
           "standingsRating": null,
           "tags": [
+            "constructive algorithms",
             "dfs and similar",
             "dp",
             "graphs",
