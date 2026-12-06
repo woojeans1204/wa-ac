@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T21:28:34.222Z",
+  "updatedAt": "2026-12-06T02:42:43.542Z",
   "problemsetFetchedAt": "2026-12-05T20:29:17.226Z",
   "ratingDisagreements": [
     {
@@ -202413,6 +202413,12 @@
     "106874": {
       "id": 106874,
       "name": "Inter University Programming Contest - MU CSE Fest 2026",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
+    },
+    "106875": {
+      "id": 106875,
+      "name": "OCPC 2024 Winter, Day 4: Latvian Contest",
       "startTimeSeconds": null,
       "durationSeconds": 18000
     }
