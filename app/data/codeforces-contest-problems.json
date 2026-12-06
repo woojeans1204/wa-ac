@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T07:31:27.064Z",
+  "updatedAt": "2026-12-06T11:44:05.450Z",
   "problemsetFetchedAt": "2026-12-06T07:31:27.010Z",
   "ratingDisagreements": [
     {
@@ -186097,6 +186097,12 @@
       "name": "Codeforces Round (Div. 3)",
       "startTimeSeconds": 1796999700,
       "durationSeconds": 8100
+    },
+    "2296": {
+      "id": 2296,
+      "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "startTimeSeconds": 1797149100,
+      "durationSeconds": 18000
     },
     "100001": {
       "id": 100001,
