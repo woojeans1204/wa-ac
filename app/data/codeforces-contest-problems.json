@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T20:30:17.948Z",
+  "updatedAt": "2026-12-07T11:26:23.929Z",
   "problemsetFetchedAt": "2026-12-06T20:30:17.895Z",
   "ratingDisagreements": [
     {
@@ -186095,7 +186095,7 @@
     },
     "2295": {
       "id": 2295,
-      "name": "Codeforces Round (Div. 3)",
+      "name": "Codeforces Round 1140 (Div. 3)",
       "startTimeSeconds": 1796999700,
       "durationSeconds": 8100
     },
@@ -202428,6 +202428,12 @@
     "106875": {
       "id": 106875,
       "name": "OCPC 2024 Winter, Day 4: Latvian Contest",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
+    },
+    "106881": {
+      "id": 106881,
+      "name": "The 2026 ICPC Asia Yokohama Regional",
       "startTimeSeconds": null,
       "durationSeconds": 18000
     }
