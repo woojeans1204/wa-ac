@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T01:59:07.308Z",
+  "updatedAt": "2026-12-08T23:29:14.763Z",
   "problemsetFetchedAt": "2026-12-08T01:59:07.247Z",
   "ratingDisagreements": [
     {
@@ -172212,6 +172212,124 @@
         }
       ]
     },
+    "2282": {
+      "name": "Kotlin Heroes: Episode 15",
+      "fetchedAt": "2026-12-08T23:29:14.711Z",
+      "problems": [
+        {
+          "contestId": 2282,
+          "index": "A",
+          "name": "Nearest Exit",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special",
+            "implementation"
+          ]
+        },
+        {
+          "contestId": 2282,
+          "index": "B",
+          "name": "Subscription Extensions",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special",
+            "implementation"
+          ]
+        },
+        {
+          "contestId": 2282,
+          "index": "C",
+          "name": "White Regions",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special",
+            "greedy",
+            "implementation"
+          ]
+        },
+        {
+          "contestId": 2282,
+          "index": "D",
+          "name": "Exchange Log",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special",
+            "constructive algorithms"
+          ]
+        },
+        {
+          "contestId": 2282,
+          "index": "E",
+          "name": "Semester",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special",
+            "binary search",
+            "data structures",
+            "dp"
+          ]
+        },
+        {
+          "contestId": 2282,
+          "index": "F",
+          "name": "Beacons",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special",
+            "dp",
+            "greedy"
+          ]
+        },
+        {
+          "contestId": 2282,
+          "index": "G",
+          "name": "Exam Preparation",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special",
+            "greedy",
+            "two pointers"
+          ]
+        },
+        {
+          "contestId": 2282,
+          "index": "H",
+          "name": "Minimum Initial String",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special"
+          ]
+        },
+        {
+          "contestId": 2282,
+          "index": "I",
+          "name": "Devices on a Circle",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special"
+          ]
+        },
+        {
+          "contestId": 2282,
+          "index": "J",
+          "name": "Shifting Points",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special"
+          ]
+        }
+      ]
+    },
     "2283": {
       "name": "Educational Codeforces Round 196 (Rated for Div. 2)",
       "fetchedAt": "2026-11-04T18:51:18.893Z",
@@ -172495,6 +172613,102 @@
             "divide and conquer",
             "dsu",
             "graphs"
+          ]
+        }
+      ]
+    },
+    "2286": {
+      "name": "Kotlin Heroes: Practice 15",
+      "fetchedAt": "2026-12-08T23:29:12.395Z",
+      "problems": [
+        {
+          "contestId": 2286,
+          "index": "A",
+          "name": "Minutes Before the New Year",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special"
+          ]
+        },
+        {
+          "contestId": 2286,
+          "index": "B",
+          "name": "Diverse Strings",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special",
+            "implementation",
+            "strings"
+          ]
+        },
+        {
+          "contestId": 2286,
+          "index": "C",
+          "name": "Array Stabilization",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special",
+            "implementation"
+          ]
+        },
+        {
+          "contestId": 2286,
+          "index": "D",
+          "name": "Berland Poker",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special",
+            "brute force",
+            "math"
+          ]
+        },
+        {
+          "contestId": 2286,
+          "index": "E",
+          "name": "Accordion",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special",
+            "greedy"
+          ]
+        },
+        {
+          "contestId": 2286,
+          "index": "F",
+          "name": "Polycarp's New Job",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special",
+            "implementation"
+          ]
+        },
+        {
+          "contestId": 2286,
+          "index": "G",
+          "name": "Cover it!",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special",
+            "graphs",
+            "shortest paths"
+          ]
+        },
+        {
+          "contestId": 2286,
+          "index": "H",
+          "name": "N Problems During K Days",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special",
+            "constructive algorithms"
           ]
         }
       ]
@@ -202451,6 +202665,12 @@
     "106883": {
       "id": 106883,
       "name": "Innopolis University Masters admission challenge 2025-2026",
+      "startTimeSeconds": null,
+      "durationSeconds": 10800
+    },
+    "106884": {
+      "id": 106884,
+      "name": "Harvard Computing Cup Qualification Round",
       "startTimeSeconds": null,
       "durationSeconds": 10800
     }
