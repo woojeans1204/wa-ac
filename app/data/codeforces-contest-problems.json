@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T00:45:23.156Z",
-  "problemsetFetchedAt": "2026-12-06T20:30:17.895Z",
+  "updatedAt": "2026-12-08T01:59:07.308Z",
+  "problemsetFetchedAt": "2026-12-08T01:59:07.247Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -172993,7 +172993,6 @@
           "tags": [
             "brute force",
             "data structures",
-            "dp",
             "math"
           ]
         },
