@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T23:29:14.763Z",
+  "updatedAt": "2026-12-09T07:54:08.848Z",
   "problemsetFetchedAt": "2026-12-08T01:59:07.247Z",
   "ratingDisagreements": [
     {
@@ -202673,6 +202673,24 @@
       "name": "Harvard Computing Cup Qualification Round",
       "startTimeSeconds": null,
       "durationSeconds": 10800
+    },
+    "106885": {
+      "id": 106885,
+      "name": "OCPC 2025 Winter, Day 5: Pizza Contest",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
+    },
+    "106886": {
+      "id": 106886,
+      "name": "OCPC 2025 Summer, Day 1: Pizza Contest 2",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
+    },
+    "106887": {
+      "id": 106887,
+      "name": "OCPC 2026 Winter, Day 6: Pizza Contest 3",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
     }
   }
 }
