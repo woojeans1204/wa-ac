@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T04:42:36.319Z",
+  "updatedAt": "2026-12-11T21:53:20.604Z",
   "problemsetFetchedAt": "2026-12-08T01:59:07.247Z",
   "ratingDisagreements": [
     {
@@ -173253,6 +173253,94 @@
           ]
         }
       ]
+    },
+    "2295": {
+      "name": "Codeforces Round 1140 (Div. 3)",
+      "fetchedAt": "2026-12-11T21:53:20.557Z",
+      "problems": [
+        {
+          "contestId": 2295,
+          "index": "A",
+          "name": "Keys and Lockers",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "implementation",
+            "math"
+          ]
+        },
+        {
+          "contestId": 2295,
+          "index": "B",
+          "name": "Banana Boxes",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "implementation",
+            "math",
+            "sortings"
+          ]
+        },
+        {
+          "contestId": 2295,
+          "index": "C",
+          "name": "Tedious Problem",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "dp",
+            "greedy"
+          ]
+        },
+        {
+          "contestId": 2295,
+          "index": "D",
+          "name": "Big Jumps",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "bitmasks",
+            "constructive algorithms"
+          ]
+        },
+        {
+          "contestId": 2295,
+          "index": "E",
+          "name": "Division Path",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "dp",
+            "graphs"
+          ]
+        },
+        {
+          "contestId": 2295,
+          "index": "F",
+          "name": "Monkey Jumps",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "binary search",
+            "dfs and similar",
+            "graphs",
+            "implementation",
+            "shortest paths",
+            "two pointers"
+          ]
+        },
+        {
+          "contestId": 2295,
+          "index": "G",
+          "name": "Shortest Statement Ever",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "math",
+            "number theory"
+          ]
+        }
+      ]
     }
   },
   "contestMetadata": {
@@ -186309,7 +186397,7 @@
     "2295": {
       "id": 2295,
       "name": "Codeforces Round 1140 (Div. 3)",
-      "startTimeSeconds": 1796999700,
+      "startTimeSeconds": 1797000300,
       "durationSeconds": 8100
     },
     "2296": {
@@ -202703,6 +202791,42 @@
       "name": "2026 Fall UT CS104c Final",
       "startTimeSeconds": 1797037200,
       "durationSeconds": 7200
+    },
+    "106892": {
+      "id": 106892,
+      "name": "2026 Taiwan NHSPC Mock Contest (Mirror)",
+      "startTimeSeconds": 1797123600,
+      "durationSeconds": 18000
+    },
+    "106893": {
+      "id": 106893,
+      "name": "MITIT Winter 2026-27 Beginner Individual Round",
+      "startTimeSeconds": null,
+      "durationSeconds": 7200
+    },
+    "106894": {
+      "id": 106894,
+      "name": "MITIT Winter 2026-27 Advanced Individual Round",
+      "startTimeSeconds": null,
+      "durationSeconds": 7200
+    },
+    "106895": {
+      "id": 106895,
+      "name": "MITIT Winter 2026-27 Beginner Team Round",
+      "startTimeSeconds": null,
+      "durationSeconds": 10800
+    },
+    "106896": {
+      "id": 106896,
+      "name": "MITIT Winter 2026-27 Advanced Team Round",
+      "startTimeSeconds": null,
+      "durationSeconds": 10800
+    },
+    "106897": {
+      "id": 106897,
+      "name": "2026 ICPC Indian Chennai Regionals",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
     }
   }
 }
