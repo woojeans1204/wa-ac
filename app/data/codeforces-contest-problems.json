@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T07:54:08.848Z",
+  "updatedAt": "2026-12-11T04:42:36.319Z",
   "problemsetFetchedAt": "2026-12-08T01:59:07.247Z",
   "ratingDisagreements": [
     {
@@ -202691,6 +202691,18 @@
       "name": "OCPC 2026 Winter, Day 6: Pizza Contest 3",
       "startTimeSeconds": null,
       "durationSeconds": 18000
+    },
+    "106890": {
+      "id": 106890,
+      "name": "Муниципальный этап ВсОШ по информатике в Липецкой области 2026 (9-11 классы)",
+      "startTimeSeconds": 1796882400,
+      "durationSeconds": 14100
+    },
+    "106891": {
+      "id": 106891,
+      "name": "2026 Fall UT CS104c Final",
+      "startTimeSeconds": 1797037200,
+      "durationSeconds": 7200
     }
   }
 }
