@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T21:53:20.604Z",
-  "problemsetFetchedAt": "2026-12-08T01:59:07.247Z",
+  "updatedAt": "2026-12-12T09:33:56.930Z",
+  "problemsetFetchedAt": "2026-12-12T09:33:56.878Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -173336,6 +173336,7 @@
           "rating": null,
           "standingsRating": null,
           "tags": [
+            "combinatorics",
             "math",
             "number theory"
           ]
