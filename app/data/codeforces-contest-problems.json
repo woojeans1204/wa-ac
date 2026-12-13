@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T09:33:56.930Z",
+  "updatedAt": "2026-12-13T04:18:23.227Z",
   "problemsetFetchedAt": "2026-12-12T09:33:56.878Z",
   "ratingDisagreements": [
     {
@@ -202828,6 +202828,12 @@
       "name": "2026 ICPC Indian Chennai Regionals",
       "startTimeSeconds": null,
       "durationSeconds": 18000
+    },
+    "106899": {
+      "id": 106899,
+      "name": "Concerine Cup 1",
+      "startTimeSeconds": 1796986800,
+      "durationSeconds": 14400
     }
   }
 }
