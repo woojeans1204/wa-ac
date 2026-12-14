@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T19:28:36.064Z",
-  "problemsetFetchedAt": "2026-12-12T09:33:56.878Z",
+  "updatedAt": "2026-12-14T14:03:50.493Z",
+  "problemsetFetchedAt": "2026-12-14T14:03:50.438Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -173390,7 +173390,9 @@
           "name": "DevOps Best Practices 2",
           "rating": null,
           "standingsRating": null,
-          "tags": []
+          "tags": [
+            "data structures"
+          ]
         },
         {
           "contestId": 2296,
@@ -173421,6 +173423,7 @@
           "rating": null,
           "standingsRating": null,
           "tags": [
+            "data structures",
             "dfs and similar",
             "graphs",
             "greedy",
