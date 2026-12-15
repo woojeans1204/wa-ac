@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T14:03:50.493Z",
+  "updatedAt": "2026-12-15T06:31:32.741Z",
   "problemsetFetchedAt": "2026-12-14T14:03:50.438Z",
   "ratingDisagreements": [
     {
@@ -173173,6 +173173,80 @@
         }
       ]
     },
+    "2293": {
+      "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
+      "fetchedAt": "2026-12-15T06:31:32.683Z",
+      "problems": [
+        {
+          "contestId": 2293,
+          "index": "A",
+          "name": "Sticky Key",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "implementation",
+            "strings"
+          ]
+        },
+        {
+          "contestId": 2293,
+          "index": "B",
+          "name": "Divisibility and XOR",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "bitmasks",
+            "constructive algorithms"
+          ]
+        },
+        {
+          "contestId": 2293,
+          "index": "C",
+          "name": "Suitable Pairs",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "data structures",
+            "math"
+          ]
+        },
+        {
+          "contestId": 2293,
+          "index": "D",
+          "name": "Weight of All Permutations",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "combinatorics",
+            "math"
+          ]
+        },
+        {
+          "contestId": 2293,
+          "index": "E",
+          "name": "Subsegment Inversion",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "bitmasks",
+            "divide and conquer",
+            "hashing",
+            "meet-in-the-middle",
+            "trees"
+          ]
+        },
+        {
+          "contestId": 2293,
+          "index": "F",
+          "name": "Minus 1 and Minus 2",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "data structures"
+          ]
+        }
+      ]
+    },
     "2294": {
       "name": "Codeforces Round 1139 (Div. 2)",
       "fetchedAt": "2026-12-05T21:28:34.159Z",
@@ -186572,6 +186646,12 @@
       "name": "Codeforces Round 1142 (Div. 3)",
       "startTimeSeconds": 1797950100,
       "durationSeconds": 8100
+    },
+    "2299": {
+      "id": 2299,
+      "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+      "startTimeSeconds": 1797757500,
+      "durationSeconds": 18000
     },
     "100001": {
       "id": 100001,
