@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T06:31:32.741Z",
-  "problemsetFetchedAt": "2026-12-14T14:03:50.438Z",
+  "updatedAt": "2026-12-15T13:55:43.436Z",
+  "problemsetFetchedAt": "2026-12-15T13:55:43.378Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -173196,7 +173196,8 @@
           "standingsRating": null,
           "tags": [
             "bitmasks",
-            "constructive algorithms"
+            "constructive algorithms",
+            "math"
           ]
         },
         {
@@ -173207,7 +173208,9 @@
           "standingsRating": null,
           "tags": [
             "data structures",
-            "math"
+            "implementation",
+            "math",
+            "two pointers"
           ]
         },
         {
@@ -173429,7 +173432,8 @@
           "standingsRating": null,
           "tags": [
             "bitmasks",
-            "greedy"
+            "greedy",
+            "two pointers"
           ]
         },
         {
@@ -173513,7 +173517,8 @@
           "rating": null,
           "standingsRating": null,
           "tags": [
-            "geometry"
+            "geometry",
+            "implementation"
           ]
         },
         {
@@ -173535,6 +173540,8 @@
           "rating": null,
           "standingsRating": null,
           "tags": [
+            "bitmasks",
+            "dp",
             "math",
             "sortings"
           ]
