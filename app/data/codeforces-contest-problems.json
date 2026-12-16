@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T13:55:43.436Z",
+  "updatedAt": "2026-12-16T02:37:27.104Z",
   "problemsetFetchedAt": "2026-12-15T13:55:43.378Z",
   "ratingDisagreements": [
     {
@@ -173577,6 +173577,92 @@
           ]
         }
       ]
+    },
+    "2297": {
+      "name": "Codeforces Round 1141 (Div. 2)",
+      "fetchedAt": "2026-12-16T02:37:27.047Z",
+      "problems": [
+        {
+          "contestId": 2297,
+          "index": "A",
+          "name": "Insert a Number",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "greedy"
+          ]
+        },
+        {
+          "contestId": 2297,
+          "index": "B",
+          "name": "Cut by GCD",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "math",
+            "number theory"
+          ]
+        },
+        {
+          "contestId": 2297,
+          "index": "C",
+          "name": "MEX and XOR",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "bitmasks",
+            "math"
+          ]
+        },
+        {
+          "contestId": 2297,
+          "index": "D1",
+          "name": "Add and Protect (easy version)",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "math",
+            "number theory"
+          ]
+        },
+        {
+          "contestId": 2297,
+          "index": "D2",
+          "name": "Add and Protect (hard version)",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "chinese remainder theorem",
+            "math",
+            "number theory"
+          ]
+        },
+        {
+          "contestId": 2297,
+          "index": "E",
+          "name": "Array Generator",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "dfs and similar",
+            "dsu",
+            "graphs",
+            "implementation",
+            "trees"
+          ]
+        },
+        {
+          "contestId": 2297,
+          "index": "F",
+          "name": "Left Right, Right Left...",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "data structures",
+            "two pointers"
+          ]
+        }
+      ]
     }
   },
   "contestMetadata": {
@@ -186659,6 +186745,42 @@
       "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
       "startTimeSeconds": 1797757500,
       "durationSeconds": 18000
+    },
+    "2300": {
+      "id": 2300,
+      "name": "Codeforces Round (Div. 2)",
+      "startTimeSeconds": 1798295700,
+      "durationSeconds": 7200
+    },
+    "2301": {
+      "id": 2301,
+      "name": "Good Bye 2026",
+      "startTimeSeconds": 1798554900,
+      "durationSeconds": 10800
+    },
+    "2302": {
+      "id": 2302,
+      "name": "Codeforces Round (Div. 1)",
+      "startTimeSeconds": 1797950100,
+      "durationSeconds": 10800
+    },
+    "2303": {
+      "id": 2303,
+      "name": "Codeforces Round (Div. 2)",
+      "startTimeSeconds": 1797950100,
+      "durationSeconds": 10800
+    },
+    "2304": {
+      "id": 2304,
+      "name": "Codeforces Round (Div. 3)",
+      "startTimeSeconds": 1797950100,
+      "durationSeconds": 10800
+    },
+    "2305": {
+      "id": 2305,
+      "name": "Codeforces Round (Div. 3)",
+      "startTimeSeconds": 1798122900,
+      "durationSeconds": 9000
     },
     "100001": {
       "id": 100001,
@@ -203081,6 +203203,12 @@
       "name": "Concerine Cup 1",
       "startTimeSeconds": 1796986800,
       "durationSeconds": 14400
+    },
+    "106905": {
+      "id": 106905,
+      "name": "2026-2027 Russia Team Open, High School Programming Contest (VKOSHP XXVII)",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
     }
   }
 }
