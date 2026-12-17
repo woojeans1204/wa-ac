@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T13:02:52.851Z",
+  "updatedAt": "2026-12-17T16:28:48.977Z",
   "problemsetFetchedAt": "2026-12-17T13:02:52.788Z",
   "ratingDisagreements": [
     {
@@ -186786,6 +186786,18 @@
       "name": "Codeforces Round 1143 (Div. 3)",
       "startTimeSeconds": 1798122900,
       "durationSeconds": 9000
+    },
+    "2306": {
+      "id": 2306,
+      "name": "Hello 2027",
+      "startTimeSeconds": 1799159700,
+      "durationSeconds": 10800
+    },
+    "2307": {
+      "id": 2307,
+      "name": "Codeforces Round (Div. 2)",
+      "startTimeSeconds": 1799332500,
+      "durationSeconds": 7200
     },
     "100001": {
       "id": 100001,
