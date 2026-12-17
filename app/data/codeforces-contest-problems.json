@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T21:04:00.037Z",
-  "problemsetFetchedAt": "2026-12-16T21:03:59.981Z",
+  "updatedAt": "2026-12-17T13:02:52.851Z",
+  "problemsetFetchedAt": "2026-12-17T13:02:52.788Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -173402,6 +173402,7 @@
           "standingsRating": null,
           "tags": [
             "binary search",
+            "brute force",
             "dfs and similar",
             "graphs",
             "implementation",
