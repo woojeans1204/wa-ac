@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T12:44:23.809Z",
-  "problemsetFetchedAt": "2026-12-18T12:44:23.746Z",
+  "updatedAt": "2026-12-19T12:05:52.303Z",
+  "problemsetFetchedAt": "2026-12-19T12:05:52.239Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -173578,7 +173578,8 @@
           "rating": null,
           "standingsRating": null,
           "tags": [
-            "constructive algorithms"
+            "constructive algorithms",
+            "graph matchings"
           ]
         }
       ]
