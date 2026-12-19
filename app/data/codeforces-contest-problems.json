@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T12:05:52.303Z",
-  "problemsetFetchedAt": "2026-12-19T12:05:52.239Z",
+  "updatedAt": "2026-12-19T17:04:23.446Z",
+  "problemsetFetchedAt": "2026-12-19T17:04:23.395Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -173639,6 +173639,7 @@
           "standingsRating": null,
           "tags": [
             "chinese remainder theorem",
+            "constructive algorithms",
             "math",
             "number theory"
           ]
