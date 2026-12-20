@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T16:05:27.683Z",
-  "problemsetFetchedAt": "2026-12-19T17:04:23.395Z",
+  "updatedAt": "2026-12-20T21:36:33.422Z",
+  "problemsetFetchedAt": "2026-12-20T21:36:33.368Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -173682,7 +173682,9 @@
           "name": "Messy Candles",
           "rating": null,
           "standingsRating": null,
-          "tags": []
+          "tags": [
+            "data structures"
+          ]
         },
         {
           "contestId": 2299,
@@ -173690,7 +173692,9 @@
           "name": "Bead Necklaces",
           "rating": null,
           "standingsRating": null,
-          "tags": []
+          "tags": [
+            "math"
+          ]
         },
         {
           "contestId": 2299,
@@ -173698,7 +173702,10 @@
           "name": "Railway Modernization",
           "rating": null,
           "standingsRating": null,
-          "tags": []
+          "tags": [
+            "dp",
+            "graphs"
+          ]
         },
         {
           "contestId": 2299,
@@ -173722,7 +173729,10 @@
           "name": "Connect the Dots",
           "rating": null,
           "standingsRating": null,
-          "tags": []
+          "tags": [
+            "2-sat",
+            "geometry"
+          ]
         },
         {
           "contestId": 2299,
@@ -173730,7 +173740,11 @@
           "name": "Christmas Tree Decoration",
           "rating": null,
           "standingsRating": null,
-          "tags": []
+          "tags": [
+            "data structures",
+            "graphs",
+            "greedy"
+          ]
         },
         {
           "contestId": 2299,
@@ -173738,7 +173752,9 @@
           "name": "Harry Doing Pottery",
           "rating": null,
           "standingsRating": null,
-          "tags": []
+          "tags": [
+            "data structures"
+          ]
         },
         {
           "contestId": 2299,
@@ -173746,7 +173762,10 @@
           "name": "The Hole Story",
           "rating": null,
           "standingsRating": null,
-          "tags": []
+          "tags": [
+            "geometry",
+            "greedy"
+          ]
         },
         {
           "contestId": 2299,
@@ -173754,7 +173773,11 @@
           "name": "Ranking LLMs",
           "rating": null,
           "standingsRating": null,
-          "tags": []
+          "tags": [
+            "binary search",
+            "brute force",
+            "sortings"
+          ]
         },
         {
           "contestId": 2299,
@@ -173762,7 +173785,10 @@
           "name": "Lily Pads",
           "rating": null,
           "standingsRating": null,
-          "tags": []
+          "tags": [
+            "graphs",
+            "math"
+          ]
         },
         {
           "contestId": 2299,
@@ -173770,7 +173796,10 @@
           "name": "Packing Hats",
           "rating": null,
           "standingsRating": null,
-          "tags": []
+          "tags": [
+            "data structures",
+            "greedy"
+          ]
         },
         {
           "contestId": 2299,
@@ -173778,7 +173807,10 @@
           "name": "Cable Car Survey",
           "rating": null,
           "standingsRating": null,
-          "tags": []
+          "tags": [
+            "data structures",
+            "geometry"
+          ]
         },
         {
           "contestId": 2299,
@@ -173786,7 +173818,9 @@
           "name": "Convex Frogs",
           "rating": null,
           "standingsRating": null,
-          "tags": []
+          "tags": [
+            "geometry"
+          ]
         }
       ]
     }
