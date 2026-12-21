@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-20T21:36:33.422Z",
+  "updatedAt": "2026-12-21T10:24:23.220Z",
   "problemsetFetchedAt": "2026-12-20T21:36:33.368Z",
   "ratingDisagreements": [
     {
@@ -203381,6 +203381,18 @@
       "name": "2026-2027 Russia Team Open, High School Programming Contest (VKOSHP XXVII)",
       "startTimeSeconds": null,
       "durationSeconds": 18000
+    },
+    "106914": {
+      "id": 106914,
+      "name": "The 21-st Beihang University Collegiate Programming Contest (BCPC 2026) - Preliminary",
+      "startTimeSeconds": 1796904000,
+      "durationSeconds": 345600
+    },
+    "106915": {
+      "id": 106915,
+      "name": "The 21-st Beihang University Collegiate Programming Contest (BCPC 2026) - Final",
+      "startTimeSeconds": 1797732000,
+      "durationSeconds": 14400
     }
   }
 }
