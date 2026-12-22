@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T13:59:26.562Z",
+  "updatedAt": "2026-12-22T16:40:22.335Z",
   "problemsetFetchedAt": "2026-12-22T13:59:26.483Z",
   "ratingDisagreements": [
     {
@@ -173057,6 +173057,22 @@
             "dfs and similar",
             "greedy",
             "trees"
+          ]
+        }
+      ]
+    },
+    "2291": {
+      "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
+      "fetchedAt": "2026-12-22T16:40:22.259Z",
+      "problems": [
+        {
+          "contestId": 2291,
+          "index": "A",
+          "name": "Multi-Agent Collaboration Routing",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "*special"
           ]
         }
       ]
