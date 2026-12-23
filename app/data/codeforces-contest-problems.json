@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T05:59:33.560Z",
+  "updatedAt": "2026-12-23T09:03:14.456Z",
   "problemsetFetchedAt": "2026-12-23T05:59:33.493Z",
   "ratingDisagreements": [
     {
@@ -203772,6 +203772,36 @@
       "name": "The 21-st Beihang University Collegiate Programming Contest (BCPC 2026) - Final",
       "startTimeSeconds": 1797732000,
       "durationSeconds": 14400
+    },
+    "106918": {
+      "id": 106918,
+      "name": "Школьный этап ВcОШ по информатике (программирование) 9-11 класс 2026 (1 группа регионов)",
+      "startTimeSeconds": null,
+      "durationSeconds": 7200
+    },
+    "106919": {
+      "id": 106919,
+      "name": "Школьный этап ВcОШ по информатике (программирование) 9-11 класс 2026 (2 группа регионов)",
+      "startTimeSeconds": null,
+      "durationSeconds": 7200
+    },
+    "106920": {
+      "id": 106920,
+      "name": "Школьный этап ВcОШ по информатике (программирование) 9-11 класс 2026 (3 группа регионов)",
+      "startTimeSeconds": null,
+      "durationSeconds": 7200
+    },
+    "106921": {
+      "id": 106921,
+      "name": "Школьный этап ВcОШ по информатике (программирование) 9-11 класс 2026 (4 группа регионов)",
+      "startTimeSeconds": null,
+      "durationSeconds": 7200
+    },
+    "106922": {
+      "id": 106922,
+      "name": "Муниципальный этап ВсОШ по информатике (программирование), Москва, 2026",
+      "startTimeSeconds": null,
+      "durationSeconds": 10800
     }
   }
 }
