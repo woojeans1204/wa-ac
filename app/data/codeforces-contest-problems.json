@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T16:31:06.870Z",
+  "updatedAt": "2026-12-23T21:31:56.613Z",
   "problemsetFetchedAt": "2026-12-23T05:59:33.493Z",
   "ratingDisagreements": [
     {
@@ -203761,6 +203761,12 @@
       "startTimeSeconds": null,
       "durationSeconds": 18000
     },
+    "106913": {
+      "id": 106913,
+      "name": "SanSi Cup 2026 Final",
+      "startTimeSeconds": null,
+      "durationSeconds": 14400
+    },
     "106914": {
       "id": 106914,
       "name": "The 21-st Beihang University Collegiate Programming Contest (BCPC 2026) - Preliminary",
@@ -203805,7 +203811,7 @@
     },
     "106923": {
       "id": 106923,
-      "name": "2026 ICPC Kanpur Regionals",
+      "name": "2026 ICPC Indian Kanpur Regionals",
       "startTimeSeconds": null,
       "durationSeconds": 18000
     }
