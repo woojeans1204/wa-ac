@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T23:06:03.272Z",
-  "problemsetFetchedAt": "2026-12-22T23:06:03.215Z",
+  "updatedAt": "2026-12-23T05:59:33.560Z",
+  "problemsetFetchedAt": "2026-12-23T05:59:33.493Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -173709,6 +173709,7 @@
           "rating": null,
           "standingsRating": null,
           "tags": [
+            "constructive algorithms",
             "math"
           ]
         },
