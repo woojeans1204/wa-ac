@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T09:03:14.456Z",
+  "updatedAt": "2026-12-23T16:31:06.870Z",
   "problemsetFetchedAt": "2026-12-23T05:59:33.493Z",
   "ratingDisagreements": [
     {
@@ -203802,6 +203802,12 @@
       "name": "Муниципальный этап ВсОШ по информатике (программирование), Москва, 2026",
       "startTimeSeconds": null,
       "durationSeconds": 10800
+    },
+    "106923": {
+      "id": 106923,
+      "name": "2026 ICPC Kanpur Regionals",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
     }
   }
 }
