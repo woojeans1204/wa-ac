@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T06:03:05.536Z",
+  "updatedAt": "2026-12-24T16:24:56.881Z",
   "problemsetFetchedAt": "2026-12-24T06:03:05.489Z",
   "ratingDisagreements": [
     {
@@ -187319,7 +187319,7 @@
     "2305": {
       "id": 2305,
       "name": "Codeforces Round 1143 (Div. 3)",
-      "startTimeSeconds": 1798122900,
+      "startTimeSeconds": 1798123500,
       "durationSeconds": 9000
     },
     "2306": {
@@ -203813,6 +203813,12 @@
     "106923": {
       "id": 106923,
       "name": "2026 ICPC Indian Kanpur Regionals",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
+    },
+    "106924": {
+      "id": 106924,
+      "name": "2026-2027 Командная олимпиада школьников Московской области по программированию (КОШМОП 2026)",
       "startTimeSeconds": null,
       "durationSeconds": 18000
     }
