@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T16:24:56.881Z",
+  "updatedAt": "2026-12-24T21:28:59.303Z",
   "problemsetFetchedAt": "2026-12-24T06:03:05.489Z",
   "ratingDisagreements": [
     {
@@ -174203,6 +174203,120 @@
           ]
         }
       ]
+    },
+    "2305": {
+      "name": "Codeforces Round 1143 (Div. 3)",
+      "fetchedAt": "2026-12-24T21:28:59.242Z",
+      "problems": [
+        {
+          "contestId": 2305,
+          "index": "A",
+          "name": "Quiet-Hour Alarm",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "brute force",
+            "implementation"
+          ]
+        },
+        {
+          "contestId": 2305,
+          "index": "B",
+          "name": "Stable Wall",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "greedy",
+            "implementation",
+            "sortings"
+          ]
+        },
+        {
+          "contestId": 2305,
+          "index": "C",
+          "name": "Who Clapped?",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "greedy",
+            "implementation",
+            "math"
+          ]
+        },
+        {
+          "contestId": 2305,
+          "index": "D",
+          "name": "Separate Lily Pads",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "bitmasks",
+            "data structures",
+            "greedy"
+          ]
+        },
+        {
+          "contestId": 2305,
+          "index": "E",
+          "name": "No Trace",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "combinatorics",
+            "data structures",
+            "sortings"
+          ]
+        },
+        {
+          "contestId": 2305,
+          "index": "F",
+          "name": "Tour Guides",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "data structures",
+            "dp",
+            "greedy"
+          ]
+        },
+        {
+          "contestId": 2305,
+          "index": "G1",
+          "name": "Leaf Fall and a Bird (Easy Version)",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "dfs and similar",
+            "greedy",
+            "trees"
+          ]
+        },
+        {
+          "contestId": 2305,
+          "index": "G2",
+          "name": "Leaf Fall and a Bird (Hard Version)",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "dfs and similar",
+            "dp",
+            "greedy",
+            "trees"
+          ]
+        },
+        {
+          "contestId": 2305,
+          "index": "H",
+          "name": "Tool Rental",
+          "rating": null,
+          "standingsRating": null,
+          "tags": [
+            "bitmasks",
+            "dp",
+            "greedy"
+          ]
+        }
+      ]
     }
   },
   "contestMetadata": {
@@ -203820,6 +203934,12 @@
       "id": 106924,
       "name": "2026-2027 Командная олимпиада школьников Московской области по программированию (КОШМОП 2026)",
       "startTimeSeconds": null,
+      "durationSeconds": 18000
+    },
+    "106925": {
+      "id": 106925,
+      "name": "ICPC Asia Dhaka Regional 2026 — Replay Contest",
+      "startTimeSeconds": 1798207500,
       "durationSeconds": 18000
     }
   }
