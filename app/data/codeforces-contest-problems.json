@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T05:58:57.868Z",
-  "problemsetFetchedAt": "2026-12-25T05:58:57.810Z",
+  "updatedAt": "2026-12-25T22:54:32.894Z",
+  "problemsetFetchedAt": "2026-12-25T22:54:32.839Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -174226,6 +174226,7 @@
           "rating": null,
           "standingsRating": null,
           "tags": [
+            "bitmasks",
             "brute force",
             "greedy",
             "implementation",
@@ -174239,6 +174240,7 @@
           "rating": null,
           "standingsRating": null,
           "tags": [
+            "constructive algorithms",
             "greedy",
             "implementation",
             "math"
@@ -174266,6 +174268,8 @@
             "combinatorics",
             "data structures",
             "greedy",
+            "hashing",
+            "math",
             "sortings"
           ]
         },
@@ -174278,7 +174282,8 @@
           "tags": [
             "data structures",
             "dp",
-            "greedy"
+            "greedy",
+            "two pointers"
           ]
         },
         {
@@ -174315,6 +174320,7 @@
           "standingsRating": null,
           "tags": [
             "bitmasks",
+            "combinatorics",
             "dp",
             "greedy"
           ]
