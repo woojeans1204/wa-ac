@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T21:28:59.303Z",
-  "problemsetFetchedAt": "2026-12-24T06:03:05.489Z",
+  "updatedAt": "2026-12-25T05:58:57.868Z",
+  "problemsetFetchedAt": "2026-12-25T05:58:57.810Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -174226,6 +174226,7 @@
           "rating": null,
           "standingsRating": null,
           "tags": [
+            "brute force",
             "greedy",
             "implementation",
             "sortings"
@@ -174264,6 +174265,7 @@
           "tags": [
             "combinatorics",
             "data structures",
+            "greedy",
             "sortings"
           ]
         },
@@ -174287,6 +174289,7 @@
           "standingsRating": null,
           "tags": [
             "dfs and similar",
+            "dp",
             "greedy",
             "trees"
           ]
