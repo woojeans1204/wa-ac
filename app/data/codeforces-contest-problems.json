@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T05:52:33.000Z",
-  "problemsetFetchedAt": "2026-12-26T05:52:32.921Z",
+  "updatedAt": "2026-12-26T13:01:26.742Z",
+  "problemsetFetchedAt": "2026-12-26T13:01:26.695Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -173826,7 +173826,8 @@
           "standingsRating": null,
           "tags": [
             "data structures",
-            "geometry"
+            "geometry",
+            "math"
           ]
         },
         {
