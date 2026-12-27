@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T19:40:42.871Z",
-  "problemsetFetchedAt": "2026-12-26T13:01:26.695Z",
+  "updatedAt": "2026-12-27T05:44:31.086Z",
+  "problemsetFetchedAt": "2026-12-27T05:44:31.011Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -173901,6 +173901,7 @@
           "rating": null,
           "standingsRating": null,
           "tags": [
+            "data structures",
             "interactive",
             "two pointers"
           ]
