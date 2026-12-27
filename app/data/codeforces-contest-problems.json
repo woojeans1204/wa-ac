@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T05:44:31.086Z",
-  "problemsetFetchedAt": "2026-12-27T05:44:31.011Z",
+  "updatedAt": "2026-12-27T13:15:59.112Z",
+  "problemsetFetchedAt": "2026-12-27T13:15:59.061Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -173879,6 +173879,7 @@
           "tags": [
             "binary search",
             "data structures",
+            "divide and conquer",
             "implementation"
           ]
         },
@@ -173971,7 +173972,10 @@
           "tags": [
             "binary search",
             "constructive algorithms",
-            "math"
+            "geometry",
+            "math",
+            "sortings",
+            "ternary search"
           ]
         },
         {
@@ -173986,7 +173990,8 @@
             "dp",
             "geometry",
             "math",
-            "sortings"
+            "sortings",
+            "ternary search"
           ]
         },
         {
@@ -173996,7 +174001,6 @@
           "rating": null,
           "standingsRating": null,
           "tags": [
-            "chinese remainder theorem",
             "constructive algorithms",
             "dsu",
             "fft",
