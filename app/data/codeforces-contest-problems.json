@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T13:15:59.112Z",
-  "problemsetFetchedAt": "2026-12-27T13:15:59.061Z",
+  "updatedAt": "2026-12-27T22:15:57.849Z",
+  "problemsetFetchedAt": "2026-12-27T22:15:57.782Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -174003,7 +174003,6 @@
           "tags": [
             "constructive algorithms",
             "dsu",
-            "fft",
             "flows",
             "graphs",
             "shortest paths",
