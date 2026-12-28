@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-28T20:46:10.322Z",
-  "problemsetFetchedAt": "2026-12-27T22:15:57.782Z",
+  "updatedAt": "2026-12-28T22:27:43.654Z",
+  "problemsetFetchedAt": "2026-12-28T22:27:43.592Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -172220,7 +172220,7 @@
           "contestId": 2282,
           "index": "A",
           "name": "Nearest Exit",
-          "rating": null,
+          "rating": 1100,
           "standingsRating": null,
           "tags": [
             "*special",
@@ -172231,7 +172231,7 @@
           "contestId": 2282,
           "index": "B",
           "name": "Subscription Extensions",
-          "rating": null,
+          "rating": 1300,
           "standingsRating": null,
           "tags": [
             "*special",
@@ -172242,7 +172242,7 @@
           "contestId": 2282,
           "index": "C",
           "name": "White Regions",
-          "rating": null,
+          "rating": 1700,
           "standingsRating": null,
           "tags": [
             "*special",
@@ -172254,7 +172254,7 @@
           "contestId": 2282,
           "index": "D",
           "name": "Exchange Log",
-          "rating": null,
+          "rating": 1800,
           "standingsRating": null,
           "tags": [
             "*special",
@@ -172265,7 +172265,7 @@
           "contestId": 2282,
           "index": "E",
           "name": "Semester",
-          "rating": null,
+          "rating": 2100,
           "standingsRating": null,
           "tags": [
             "*special",
@@ -172278,7 +172278,7 @@
           "contestId": 2282,
           "index": "F",
           "name": "Beacons",
-          "rating": null,
+          "rating": 2000,
           "standingsRating": null,
           "tags": [
             "*special",
@@ -172290,7 +172290,7 @@
           "contestId": 2282,
           "index": "G",
           "name": "Exam Preparation",
-          "rating": null,
+          "rating": 2300,
           "standingsRating": null,
           "tags": [
             "*special",
@@ -172302,7 +172302,7 @@
           "contestId": 2282,
           "index": "H",
           "name": "Minimum Initial String",
-          "rating": null,
+          "rating": 2800,
           "standingsRating": null,
           "tags": [
             "*special"
@@ -172312,7 +172312,7 @@
           "contestId": 2282,
           "index": "I",
           "name": "Devices on a Circle",
-          "rating": null,
+          "rating": 2700,
           "standingsRating": null,
           "tags": [
             "*special"
@@ -172322,7 +172322,7 @@
           "contestId": 2282,
           "index": "J",
           "name": "Shifting Points",
-          "rating": null,
+          "rating": 3200,
           "standingsRating": null,
           "tags": [
             "*special"
@@ -172721,7 +172721,7 @@
           "contestId": 2287,
           "index": "A1",
           "name": "Yukari Yakumo and the Boundary Stones (Easy Version)",
-          "rating": null,
+          "rating": 1000,
           "standingsRating": null,
           "tags": [
             "dp",
@@ -172732,7 +172732,7 @@
           "contestId": 2287,
           "index": "A2",
           "name": "Yukari Yakumo and the Boundary Stones (Hard Version)",
-          "rating": null,
+          "rating": 1600,
           "standingsRating": null,
           "tags": [
             "constructive algorithms",
@@ -172743,7 +172743,7 @@
           "contestId": 2287,
           "index": "B",
           "name": "Satori Komeiji and the Metro",
-          "rating": null,
+          "rating": 1700,
           "standingsRating": null,
           "tags": [
             "binary search",
@@ -172755,7 +172755,7 @@
           "contestId": 2287,
           "index": "C",
           "name": "Cirno and the Math Problem",
-          "rating": null,
+          "rating": 2300,
           "standingsRating": null,
           "tags": [
             "bitmasks",
@@ -172769,7 +172769,7 @@
           "contestId": 2287,
           "index": "D",
           "name": "Patchouli Knowledge and the String",
-          "rating": null,
+          "rating": 2700,
           "standingsRating": null,
           "tags": [
             "binary search",
@@ -172784,7 +172784,7 @@
           "contestId": 2287,
           "index": "E1",
           "name": "Marisa Kirisame and the Game (Easy Version)",
-          "rating": null,
+          "rating": 3400,
           "standingsRating": null,
           "tags": [
             "dp",
@@ -172795,7 +172795,7 @@
           "contestId": 2287,
           "index": "E2",
           "name": "Marisa Kirisame and the Game (Hard Version)",
-          "rating": null,
+          "rating": 3500,
           "standingsRating": null,
           "tags": [
             "dp",
@@ -172812,7 +172812,7 @@
           "contestId": 2288,
           "index": "A",
           "name": "Youmu Konpaku and the Duel",
-          "rating": null,
+          "rating": 800,
           "standingsRating": null,
           "tags": [
             "brute force",
@@ -172823,7 +172823,7 @@
           "contestId": 2288,
           "index": "B1",
           "name": "Yukari Yakumo and the Boundary Stones (Easy Version)",
-          "rating": null,
+          "rating": 1000,
           "standingsRating": null,
           "tags": [
             "dp",
@@ -172834,11 +172834,10 @@
           "contestId": 2288,
           "index": "B2",
           "name": "Yukari Yakumo and the Boundary Stones (Hard Version)",
-          "rating": null,
+          "rating": 1600,
           "standingsRating": null,
           "tags": [
             "constructive algorithms",
-            "greedy",
             "interactive"
           ]
         },
@@ -172846,7 +172845,7 @@
           "contestId": 2288,
           "index": "C",
           "name": "Reimu Hakurei and the Youkai",
-          "rating": null,
+          "rating": 1200,
           "standingsRating": null,
           "tags": [
             "greedy",
@@ -172857,22 +172856,26 @@
           "contestId": 2288,
           "index": "D",
           "name": "Satori Komeiji and the Metro",
-          "rating": null,
+          "rating": 1700,
           "standingsRating": null,
           "tags": [
             "binary search",
-            "greedy"
+            "greedy",
+            "two pointers"
           ]
         },
         {
           "contestId": 2288,
           "index": "E",
           "name": "Cirno and the Math Problem",
-          "rating": null,
+          "rating": 2300,
           "standingsRating": null,
           "tags": [
+            "bitmasks",
+            "brute force",
             "dp",
-            "math"
+            "math",
+            "number theory"
           ]
         }
       ]
@@ -172885,7 +172888,7 @@
           "contestId": 2289,
           "index": "A",
           "name": "Problem from Dolgoderevenskoye",
-          "rating": null,
+          "rating": 800,
           "standingsRating": null,
           "tags": [
             "math",
@@ -172896,7 +172899,7 @@
           "contestId": 2289,
           "index": "B",
           "name": "Problem from Chebarkul",
-          "rating": null,
+          "rating": 900,
           "standingsRating": null,
           "tags": [
             "data structures",
@@ -172907,7 +172910,7 @@
           "contestId": 2289,
           "index": "C",
           "name": "Problem from Ust-Katav",
-          "rating": null,
+          "rating": 1200,
           "standingsRating": null,
           "tags": [
             "binary search",
@@ -172918,7 +172921,7 @@
           "contestId": 2289,
           "index": "D",
           "name": "Problem from Yuzhnouralsk",
-          "rating": null,
+          "rating": 1700,
           "standingsRating": null,
           "tags": [
             "data structures",
@@ -172931,7 +172934,7 @@
           "contestId": 2289,
           "index": "E",
           "name": "The Problem from Silach",
-          "rating": null,
+          "rating": 2000,
           "standingsRating": null,
           "tags": [
             "brute force",
@@ -172946,7 +172949,7 @@
           "contestId": 2289,
           "index": "F",
           "name": "Problem from Malinovka",
-          "rating": null,
+          "rating": 2400,
           "standingsRating": null,
           "tags": [
             "brute force",
@@ -172965,7 +172968,7 @@
           "contestId": 2290,
           "index": "A",
           "name": "Three Piles",
-          "rating": null,
+          "rating": 800,
           "standingsRating": null,
           "tags": [
             "implementation",
@@ -172976,7 +172979,7 @@
           "contestId": 2290,
           "index": "B",
           "name": "Stubborn Pen",
-          "rating": null,
+          "rating": 800,
           "standingsRating": null,
           "tags": [
             "implementation",
@@ -172987,7 +172990,7 @@
           "contestId": 2290,
           "index": "C",
           "name": "Books on a Shelf",
-          "rating": null,
+          "rating": 900,
           "standingsRating": null,
           "tags": [
             "constructive algorithms",
@@ -172999,7 +173002,7 @@
           "contestId": 2290,
           "index": "D",
           "name": "Letters Down",
-          "rating": null,
+          "rating": 1100,
           "standingsRating": null,
           "tags": [
             "data structures",
@@ -173013,7 +173016,7 @@
           "contestId": 2290,
           "index": "E",
           "name": "Avalanche",
-          "rating": null,
+          "rating": 1300,
           "standingsRating": null,
           "tags": [
             "dp",
@@ -173025,7 +173028,7 @@
           "contestId": 2290,
           "index": "F",
           "name": "Value Counters",
-          "rating": null,
+          "rating": 1600,
           "standingsRating": null,
           "tags": [
             "binary search",
@@ -173037,7 +173040,7 @@
           "contestId": 2290,
           "index": "G1",
           "name": "Lakeside Trail (Easy Version)",
-          "rating": null,
+          "rating": 1700,
           "standingsRating": null,
           "tags": [
             "binary search",
@@ -173049,7 +173052,7 @@
           "contestId": 2290,
           "index": "G2",
           "name": "Lakeside Trail (Hard Version)",
-          "rating": null,
+          "rating": 1900,
           "standingsRating": null,
           "tags": [
             "binary search",
@@ -173062,7 +173065,7 @@
           "contestId": 2290,
           "index": "H",
           "name": "Extra Road",
-          "rating": null,
+          "rating": 1700,
           "standingsRating": null,
           "tags": [
             "binary search",
@@ -173097,7 +173100,7 @@
           "contestId": 2292,
           "index": "A",
           "name": "Picnic for Two",
-          "rating": null,
+          "rating": 800,
           "standingsRating": null,
           "tags": [
             "implementation",
@@ -173108,7 +173111,7 @@
           "contestId": 2292,
           "index": "B",
           "name": "Grapefruit Juice",
-          "rating": null,
+          "rating": 800,
           "standingsRating": null,
           "tags": [
             "greedy",
@@ -173119,7 +173122,7 @@
           "contestId": 2292,
           "index": "C",
           "name": "Finding Shapes in the Clouds",
-          "rating": null,
+          "rating": 1000,
           "standingsRating": null,
           "tags": [
             "constructive algorithms",
@@ -173131,7 +173134,7 @@
           "contestId": 2292,
           "index": "D",
           "name": "Unexpected Precipitation",
-          "rating": null,
+          "rating": 1200,
           "standingsRating": null,
           "tags": [
             "dp",
@@ -173142,7 +173145,7 @@
           "contestId": 2292,
           "index": "E",
           "name": "Blush",
-          "rating": null,
+          "rating": 1600,
           "standingsRating": null,
           "tags": [
             "binary search",
@@ -173155,7 +173158,7 @@
           "contestId": 2292,
           "index": "F",
           "name": "Pink-Black",
-          "rating": null,
+          "rating": 1900,
           "standingsRating": null,
           "tags": [
             "constructive algorithms",
@@ -173168,7 +173171,7 @@
           "contestId": 2292,
           "index": "G",
           "name": "Soft Memories",
-          "rating": null,
+          "rating": 1900,
           "standingsRating": null,
           "tags": [
             "greedy",
@@ -173179,7 +173182,7 @@
           "contestId": 2292,
           "index": "H",
           "name": "Missed Call",
-          "rating": null,
+          "rating": 2200,
           "standingsRating": null,
           "tags": [
             "dp",
@@ -173197,7 +173200,7 @@
           "contestId": 2293,
           "index": "A",
           "name": "Sticky Key",
-          "rating": null,
+          "rating": 800,
           "standingsRating": null,
           "tags": [
             "implementation",
@@ -173208,7 +173211,7 @@
           "contestId": 2293,
           "index": "B",
           "name": "Divisibility and XOR",
-          "rating": null,
+          "rating": 1000,
           "standingsRating": null,
           "tags": [
             "bitmasks",
@@ -173220,7 +173223,7 @@
           "contestId": 2293,
           "index": "C",
           "name": "Suitable Pairs",
-          "rating": null,
+          "rating": 1200,
           "standingsRating": null,
           "tags": [
             "binary search",
@@ -173234,7 +173237,7 @@
           "contestId": 2293,
           "index": "D",
           "name": "Weight of All Permutations",
-          "rating": null,
+          "rating": 1600,
           "standingsRating": null,
           "tags": [
             "combinatorics",
@@ -173245,7 +173248,7 @@
           "contestId": 2293,
           "index": "E",
           "name": "Subsegment Inversion",
-          "rating": null,
+          "rating": 2200,
           "standingsRating": null,
           "tags": [
             "bitmasks",
@@ -173261,7 +173264,7 @@
           "contestId": 2293,
           "index": "F",
           "name": "Minus 1 and Minus 2",
-          "rating": null,
+          "rating": 2900,
           "standingsRating": null,
           "tags": [
             "data structures"
@@ -173277,7 +173280,7 @@
           "contestId": 2294,
           "index": "A",
           "name": "Domino String",
-          "rating": null,
+          "rating": 800,
           "standingsRating": null,
           "tags": [
             "greedy"
@@ -173287,7 +173290,7 @@
           "contestId": 2294,
           "index": "B",
           "name": "Koshary II",
-          "rating": null,
+          "rating": 800,
           "standingsRating": null,
           "tags": [
             "constructive algorithms",
@@ -173298,7 +173301,7 @@
           "contestId": 2294,
           "index": "C",
           "name": "Double Split Experiment",
-          "rating": null,
+          "rating": 1200,
           "standingsRating": null,
           "tags": [
             "brute force",
@@ -173310,7 +173313,7 @@
           "contestId": 2294,
           "index": "D",
           "name": "Drama",
-          "rating": null,
+          "rating": 1700,
           "standingsRating": null,
           "tags": [
             "bitmasks",
@@ -173323,7 +173326,7 @@
           "contestId": 2294,
           "index": "E",
           "name": "Magnetic",
-          "rating": null,
+          "rating": 2200,
           "standingsRating": null,
           "tags": [
             "constructive algorithms",
@@ -173339,7 +173342,7 @@
           "contestId": 2294,
           "index": "F",
           "name": "Homecoming",
-          "rating": null,
+          "rating": 2600,
           "standingsRating": null,
           "tags": [
             "dfs and similar",
