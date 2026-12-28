@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T22:15:57.849Z",
+  "updatedAt": "2026-12-28T20:46:10.322Z",
   "problemsetFetchedAt": "2026-12-27T22:15:57.782Z",
   "ratingDisagreements": [
     {
@@ -204044,6 +204044,12 @@
       "name": "2026 HZCU Programming Contest",
       "startTimeSeconds": 1798263000,
       "durationSeconds": 14400
+    },
+    "106930": {
+      "id": 106930,
+      "name": "2026 ICPC Indian Mathura Regionals",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
     }
   }
 }
