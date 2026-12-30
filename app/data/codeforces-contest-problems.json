@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T20:26:29.989Z",
-  "problemsetFetchedAt": "2026-12-29T19:57:18.194Z",
+  "updatedAt": "2026-12-30T06:25:23.680Z",
+  "problemsetFetchedAt": "2026-12-30T06:25:23.608Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -173938,7 +173938,6 @@
           "tags": [
             "2-sat",
             "brute force",
-            "graph matchings",
             "greedy",
             "sortings"
           ]
@@ -173950,8 +173949,7 @@
           "rating": 800,
           "standingsRating": 800,
           "tags": [
-            "games",
-            "graph matchings"
+            "games"
           ]
         },
         {
@@ -173962,8 +173960,8 @@
           "standingsRating": 1300,
           "tags": [
             "binary search",
-            "divide and conquer",
-            "graph matchings"
+            "bitmasks",
+            "divide and conquer"
           ]
         },
         {
@@ -173974,8 +173972,8 @@
           "standingsRating": 1200,
           "tags": [
             "brute force",
-            "graph matchings",
-            "math"
+            "math",
+            "sortings"
           ]
         },
         {
@@ -173985,7 +173983,6 @@
           "rating": 1600,
           "standingsRating": 1600,
           "tags": [
-            "graph matchings",
             "graphs",
             "shortest paths"
           ]
@@ -173999,7 +173996,6 @@
           "tags": [
             "combinatorics",
             "dp",
-            "graph matchings",
             "math"
           ]
         },
@@ -174010,8 +174006,10 @@
           "rating": 2400,
           "standingsRating": 2400,
           "tags": [
+            "constructive algorithms",
             "data structures",
             "graphs",
+            "greedy",
             "math",
             "number theory",
             "sortings"
