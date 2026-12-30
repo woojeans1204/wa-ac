@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T06:25:23.680Z",
-  "problemsetFetchedAt": "2026-12-30T06:25:23.608Z",
+  "updatedAt": "2026-12-30T19:30:38.949Z",
+  "problemsetFetchedAt": "2026-12-30T19:30:38.890Z",
   "ratingDisagreements": [
     {
       "contestId": 2152,
@@ -173936,7 +173936,6 @@
           "rating": 800,
           "standingsRating": 800,
           "tags": [
-            "2-sat",
             "brute force",
             "greedy",
             "sortings"
@@ -174023,7 +174022,8 @@
           "standingsRating": 2700,
           "tags": [
             "data structures",
-            "dp"
+            "dp",
+            "greedy"
           ]
         },
         {
