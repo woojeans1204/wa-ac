@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-31T19:50:36.187Z",
+  "updatedAt": "2027-01-02T13:32:36.392Z",
   "problemsetFetchedAt": "2026-12-31T19:50:36.135Z",
   "ratingDisagreements": [
     {
@@ -204704,6 +204704,18 @@
       "name": "Bangladesh Olympiad in Informatics Practice Round 5",
       "startTimeSeconds": null,
       "durationSeconds": 14400
+    },
+    "106932": {
+      "id": 106932,
+      "name": "2026 ICPC Indian Amritapuri Regionals",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
+    },
+    "106933": {
+      "id": 106933,
+      "name": "RUET CSE Fest 2K27 — Inter University Programming Contest (IUPC)",
+      "startTimeSeconds": null,
+      "durationSeconds": 18000
     }
   }
 }
